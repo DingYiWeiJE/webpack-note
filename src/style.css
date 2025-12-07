@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'MyFont';
+  src: url('./my-font.ttf') format('truetype'),
+    url('./my-font2.ttf') format('truetype');
+  font-display: swap;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.hello {
+  font-family: 'MyFont';
+  color: red;
+  background: url('./bg.jpg');
+}
